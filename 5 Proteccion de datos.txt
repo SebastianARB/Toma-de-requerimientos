@@ -1,0 +1,15 @@
+5. Proteccion de datos
+
+Preguntarse:
+
+- Que datos personales guardo.
+- Para que los necesito.
+- Quien puede verlos.
+- Como se eliminan.
+- Como se exportan.
+- Como se respaldan.
+- Que pasa si hay filtracion.
+
+Regla simple: guardar solo lo necesario.
+
+No guardar documentos, fotos, telefonos o datos sensibles sin una razon clara.

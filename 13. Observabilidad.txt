@@ -1,0 +1,19 @@
+13. Observabilidad
+
+Cuando algo falla, necesitas saber que paso.
+
+Tener:
+
+- Logs.
+- Registro de errores.
+- Alertas.
+- Historial de acciones.
+- Metricas basicas.
+- Uptime monitor.
+
+Ejemplo:
+
+- Usuario X cambio el precio del plan.
+- Usuario Y elimino una imagen.
+- Fallo pago de suscripcion.
+- Error 500 en /dashboard/settings/

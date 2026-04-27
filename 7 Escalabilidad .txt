@@ -1,0 +1,20 @@
+7. Escalabilidad realista
+
+Al inicio no necesitas arquitectura de Netflix.
+
+Pero si necesitas no cerrarte puertas:
+
+- Codigo modular.
+- Separacion de responsabilidades.
+- Servicios desacoplados.
+- Archivos estaticos/media bien gestionados.
+- Base de datos escalable.
+- Cache cuando haga falta.
+- Jobs en segundo plano si hay tareas pesadas.
+
+Ejemplo:
+
+- Emails -> cola/background task.
+- Imagenes -> storage tipo S3/R2.
+- Pagos -> integracion separada.
+- Logs -> sistema centralizado.

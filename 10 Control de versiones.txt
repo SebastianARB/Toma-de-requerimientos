@@ -1,0 +1,17 @@
+10. Control de versiones
+
+Usar Git desde el dia 1.
+
+Ramas recomendadas:
+
+- main
+- dev
+- feature/nueva-funcion
+- fix/error-login
+
+Antes de pedirle cambios grandes a Codex:
+
+git add .
+git commit -m "estado estable antes de cambios"
+
+Asi puedes volver atras.

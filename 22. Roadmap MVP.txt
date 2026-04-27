@@ -1,0 +1,28 @@
+22. Roadmap MVP
+
+Dividir el producto en fases.
+
+Fase 1: cobrar o validar
+
+- Landing.
+- Registro/login.
+- Funcion principal.
+- Panel simple.
+- Contacto o pago.
+
+Fase 2: operar
+
+- Admin.
+- Emails.
+- Logs.
+- Backups.
+- Soporte.
+
+Fase 3: escalar
+
+- Automatizaciones.
+- Integraciones.
+- Reportes.
+- Mejoras de rendimiento.
+
+Si una tarea no ayuda a vender, validar u operar, no entra al MVP.

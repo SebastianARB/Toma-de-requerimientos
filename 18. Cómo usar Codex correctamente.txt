@@ -1,0 +1,20 @@
+18. Como usar Codex correctamente
+
+No pedir:
+
+"Hazme un SaaS completo."
+
+Pedir por etapas:
+
+Analiza la arquitectura actual.
+No modifiques codigo todavia.
+Detecta problemas de seguridad, estructura y escalabilidad.
+Devuelve una lista priorizada.
+
+Luego:
+
+Implementa solo la mejora numero 1.
+No cambies estilos.
+No reescribas archivos completos.
+Manten compatibilidad.
+Entrega diff minimo.

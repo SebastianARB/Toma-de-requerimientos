@@ -1,0 +1,18 @@
+20. Mi recomendacion practica
+
+Orden correcto:
+
+1. Documento del producto
+2. Validacion comercial
+3. Modelo de datos
+4. Arquitectura
+5. Diseno visual
+6. MVP funcional
+7. Seguridad base
+8. Panel admin/dashboard
+9. Pagos si aplica
+10. Testing
+11. Deploy
+12. Backups
+13. Soporte y operacion
+14. Mejoras y escalabilidad

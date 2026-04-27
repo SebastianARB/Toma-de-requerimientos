@@ -1,0 +1,21 @@
+23. Analitica y negocio
+
+Medir desde el inicio:
+
+- Visitas.
+- Registros.
+- Activaciones.
+- Usuarios activos.
+- Conversion a pago.
+- Cancelaciones.
+- Ingresos mensuales.
+- Errores criticos.
+
+Metricas simples:
+
+- MRR: ingreso mensual recurrente.
+- Churn: clientes que cancelan.
+- CAC: costo de conseguir cliente.
+- LTV: valor estimado del cliente.
+
+Lo que no se mide no se mejora.

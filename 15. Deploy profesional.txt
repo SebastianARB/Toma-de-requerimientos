@@ -1,0 +1,25 @@
+15. Deploy profesional
+
+Evitar subirlo "a mano" sin control.
+
+Ideal:
+
+- GitHub.
+- Deploy automatico.
+- Variables de entorno.
+- Base de datos administrada.
+- Backups.
+- HTTPS.
+- Dominio propio.
+- Logs.
+- Rollback.
+
+Opciones tipicas:
+
+- Render.
+- Railway.
+- Fly.io.
+- VPS.
+- DigitalOcean.
+- Hetzner.
+- Cloudflare.

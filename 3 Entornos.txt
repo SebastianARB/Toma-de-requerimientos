@@ -1,0 +1,20 @@
+3. Separar entornos
+
+Minimo:
+
+- dev: desarrollo local.
+- staging: pruebas antes de produccion.
+- prod: produccion real.
+
+Nunca usar la misma base de datos para todo.
+
+Variables sensibles en .env:
+
+SECRET_KEY=
+DATABASE_URL=
+EMAIL_HOST=
+STRIPE_SECRET_KEY=
+DEBUG=False
+
+Nunca subir claves a GitHub.
+Mantener .env.example sin secretos reales.

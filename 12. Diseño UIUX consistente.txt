@@ -1,0 +1,16 @@
+12. Diseno UI/UX consistente
+
+Definir:
+
+- Paleta de colores.
+- Tipografias.
+- Componentes reutilizables.
+- Layout base.
+- Botones.
+- Formularios.
+- Mensajes de error.
+- Estados vacios.
+- Responsive movil.
+- Accesibilidad basica.
+
+No crear cada pantalla con estilos distintos.

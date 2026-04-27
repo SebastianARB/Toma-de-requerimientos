@@ -1,0 +1,21 @@
+19. Checklist antes de lanzar
+
+Antes de produccion:
+
+- DEBUG=False
+- Dominio configurado.
+- HTTPS activo.
+- Backups activos.
+- Restauracion probada.
+- Formularios protegidos.
+- Admin protegido.
+- Logs funcionando.
+- Emails funcionando.
+- Pagos probados.
+- Webhooks probados.
+- Permisos probados.
+- Responsive revisado.
+- Base de datos limpia.
+- Variables secretas fuera del repo.
+- Errores 404/500 personalizados.
+- Plan de soporte definido.

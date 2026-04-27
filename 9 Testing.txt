@@ -1,0 +1,18 @@
+9. Testing minimo
+
+Aunque uses vibecoding, necesitas pruebas.
+
+Minimo:
+
+- Login.
+- Registro.
+- Crear/editar/eliminar recursos.
+- Permisos.
+- Pagos.
+- Webhooks.
+- Formularios.
+- Subida de imagenes.
+- Seguridad basica.
+- Flujo completo del cliente.
+
+No necesitas 500 tests al inicio, pero si pruebas de lo critico.

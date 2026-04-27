@@ -1,0 +1,16 @@
+8. Sistema de permisos
+
+Muy importante en SaaS.
+
+Ejemplo:
+
+- Superadmin: ve todo.
+- Dueno del negocio: ve solo su negocio.
+- Empleado: ve secciones limitadas.
+- Cliente final: solo interactua con el sitio.
+
+Reglas:
+
+- Nunca confiar solo en ocultar botones en el frontend.
+- El backend debe bloquear lo que el usuario no puede hacer.
+- Cada endpoint debe validar usuario, rol y recurso.

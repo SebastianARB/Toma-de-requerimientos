@@ -1,0 +1,14 @@
+11. Documentacion
+
+Tener minimo:
+
+- README.md
+- docs/producto.md
+- docs/arquitectura.md
+- docs/seguridad.md
+- docs/deploy.md
+- docs/modelos.md
+- docs/prompts-codex.md
+- docs/decisiones.md
+
+Esto ayuda mucho cuando Codex debe continuar el proyecto sin destruirlo.

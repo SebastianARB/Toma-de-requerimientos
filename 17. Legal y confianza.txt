@@ -1,0 +1,12 @@
+17. Legal y confianza
+
+Segun el tipo de app:
+
+- Terminos y condiciones.
+- Politica de privacidad.
+- Politica de cookies.
+- Aviso de tratamiento de datos.
+- Contacto visible.
+- Eliminacion de cuenta.
+- Exportacion de datos si aplica.
+- Datos de facturacion claros.

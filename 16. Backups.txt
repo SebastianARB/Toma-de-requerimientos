@@ -1,0 +1,11 @@
+16. Backups
+
+Obligatorio.
+
+- Backup diario de base de datos.
+- Backup de archivos subidos.
+- Prueba de restauracion.
+- Copia externa.
+- Retencion definida.
+
+Backup que nunca probaste = no existe.

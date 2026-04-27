@@ -1,0 +1,24 @@
+4. Seguridad base obligatoria
+
+Esto no es opcional:
+
+- Autenticacion segura.
+- Contrasenas hasheadas.
+- Proteccion CSRF.
+- Validacion de formularios.
+- Rate limiting.
+- Sanitizacion de inputs.
+- Permisos por rol.
+- Logs de actividad critica.
+- Backups automaticos.
+- HTTPS obligatorio.
+- Cookies seguras.
+- No exponer errores internos al usuario.
+- Dependencias actualizadas.
+
+En produccion:
+
+DEBUG = False
+SECURE_SSL_REDIRECT = True
+SESSION_COOKIE_SECURE = True
+CSRF_COOKIE_SECURE = True

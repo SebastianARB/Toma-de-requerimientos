@@ -1,0 +1,15 @@
+24. Soporte y operacion
+
+Una app que factura necesita operacion.
+
+Definir:
+
+- Email o canal de soporte.
+- Tiempo de respuesta esperado.
+- Proceso para reportar errores.
+- Preguntas frecuentes.
+- Plantillas de respuesta.
+- Usuario admin para revisar casos.
+- Politica de reembolsos si aplica.
+
+Sin soporte, cada error se convierte en perdida de confianza.

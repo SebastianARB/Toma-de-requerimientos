@@ -1,0 +1,17 @@
+14. Pagos y facturacion
+
+Si es SaaS:
+
+- Plan gratuito.
+- Plan pago.
+- Estado de suscripcion.
+- Fecha de vencimiento.
+- Webhooks de pago.
+- Bloqueo por deuda.
+- Historial de pagos.
+- Facturacion si aplica.
+- Reintentos de cobro.
+- Cancelacion y cambio de plan.
+
+No confiar solo en "pago exitoso" del frontend.
+Los webhooks del proveedor deben confirmar el pago.

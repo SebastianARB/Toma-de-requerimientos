@@ -1,0 +1,17 @@
+1. Definir producto antes de programar
+
+Antes de tocar codigo:
+
+- Problema concreto que resuelve.
+- Cliente ideal y quien paga.
+- Dolor actual y costo de no resolverlo.
+- MVP: funciones minimas para cobrar o validar.
+- Fuera del MVP: cosas que NO tendra al inicio.
+- Modelo de negocio: suscripcion, pago unico, comision, setup, soporte.
+- Datos que guardara.
+- Usuarios y roles: admin, dueno, empleado, cliente, visitante.
+- Resultado esperado para el usuario.
+
+Ejemplo:
+
+"SaaS para negocios pequenos que permite crear una web editable, administrar textos, imagenes, servicios y recibir contactos por WhatsApp."

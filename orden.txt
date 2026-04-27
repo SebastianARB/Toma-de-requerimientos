@@ -1,0 +1,78 @@
+Paso a paso practico para tomar requerimientos
+
+1. Entender el negocio
+- Que problema concreto quieres resolver?
+- Para quien es exactamente?
+- Como se hace hoy y que falla?
+- Que resultado esperas lograr con el sitio/app?
+
+2. Definir la primera version
+- Cuales son las 3 funciones imprescindibles del MVP?
+- Que cosas quedan fuera de la primera version?
+- Que debe poder hacer el usuario desde que entra hasta que termina?
+- Como sabremos que la primera version funciono?
+
+3. Aclarar usuarios, datos e integraciones
+- Que tipos de usuarios habra y que puede hacer cada uno?
+- Que datos se van a guardar?
+- Hay datos sensibles, permisos o temas legales?
+- Necesita pagos, WhatsApp, email, CRM, mapas u otra integracion?
+
+4. Ordenar contenido y referencias
+- Ya tienes logo, textos, imagenes, precios y servicios?
+- Que ejemplos te gustan y por que?
+- Que ejemplos no te gustan y por que?
+- Hay colores, tono de marca o estilo visual definido?
+
+5. Revisar negocio y prioridades
+- Como piensas monetizarlo?
+- Quien paga y cuanto estaria dispuesto a pagar?
+- Que es necesario para vender, validar u operar?
+- Que puede esperar para una segunda fase?
+
+6. Cerrar condiciones del proyecto
+- Cual es el plazo real?
+- Que presupuesto tienes?
+- Quien aprueba cambios?
+- Como se entregaran comentarios y aprobaciones?
+
+7. Convertir respuestas en plan
+- Documento del producto.
+- Roadmap MVP.
+- Modelo de datos.
+- Arquitectura.
+- Diseno UI/UX.
+- Desarrollo por etapas.
+- Testing, deploy, backups y soporte.
+
+Version corta para WhatsApp:
+
+Hola, para entender bien tu proyecto necesito 6 datos:
+
+1. Que problema quieres resolver?
+2. Para quien es exactamente?
+3. Que debe tener si o si la primera version?
+4. Como va a ganar dinero o como validaremos que sirve?
+5. Tienes logo, textos, imagenes, precios o referencias?
+6. Que plazo y presupuesto manejas?
+
+Formulario simple:
+
+Nombre del proyecto:
+Empresa o marca:
+Problema que resuelve:
+Usuario principal:
+Objetivo principal:
+Funciones imprescindibles del MVP:
+Cosas fuera de la primera version:
+Modelo de negocio:
+Tipos de usuarios y permisos:
+Datos que se guardaran:
+Integraciones necesarias:
+Contenido disponible:
+Referencias que gustan:
+Referencias que no gustan:
+Plazo ideal:
+Presupuesto estimado:
+Persona que aprueba cambios:
+Riesgos legales o datos sensibles:

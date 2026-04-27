@@ -1,0 +1,29 @@
+2. Arquitectura ordenada desde el inicio
+
+No dejar que Codex cree archivos al azar.
+
+Estructura base recomendada:
+
+proyecto/
+  backend/
+  frontend/
+  docs/
+  scripts/
+  tests/
+  .env.example
+  README.md
+  docker-compose.yml
+
+En Django, por ejemplo:
+
+apps/
+  accounts/
+  billing/
+  core/
+  dashboard/
+  tenants/
+  websites/
+  support/
+
+Regla: cada modulo debe tener una responsabilidad clara.
+Si una funcion no sabes donde ponerla, falta diseno.
